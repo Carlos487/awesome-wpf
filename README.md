@@ -157,6 +157,7 @@ Inspired by [awesome](https://github.com/sindresorhus/awesome), [awesome-dotnet]
 
 ## Sample Apps
 
+- [PaperClip](https://github.com/FawltyTwr/Clippy) - An animated Office 97 paperclip desktop companion in .NET 10 WPF featuring 60fps vector art, OpenType COLR/CPAL color emojis, and synthesized retro PCM audio.
 - [SimpleTrader](https://github.com/SingletonSean/SimpleTrader) - A full stack WPF MVVM trading application.
 - [The World's Simplest C# WPF MVVM Example](https://github.com/MarkWithall/worlds-simplest-csharp-wpf-mvvm-example) - A simple MVVM example using WPF and C# 9.
 
