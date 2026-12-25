@@ -157,6 +157,7 @@ Inspired by [awesome](https://github.com/sindresorhus/awesome), [awesome-dotnet]
 
 ## Sample Apps
 
+- [Kumquat](https://github.com/iandifilippo/Kumquat) - A file converter with a drag-and-drop ring drawn with DrawingContext, and windows that use the .NET Fluent theme.
 - [SimpleTrader](https://github.com/SingletonSean/SimpleTrader) - A full stack WPF MVVM trading application.
 - [The World's Simplest C# WPF MVVM Example](https://github.com/MarkWithall/worlds-simplest-csharp-wpf-mvvm-example) - A simple MVVM example using WPF and C# 9.
 
